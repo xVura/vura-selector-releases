@@ -5,7 +5,7 @@ name: Pachete
 on:
   push:
     branches: [main]
-    paths: ['latest/versiune.txt']
+    paths: ['latest/versiune.txt', '.github/workflows/pachete.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -57,7 +57,9 @@ jobs:
       - name: Imagine disc (.dmg)
         run: |
           mkdir -p dmg && cd dmg && unzip -q ../Vura-Selector-macOS.zip && ln -s /Applications Applications && cd ..
-          hdiutil create -volname "Vura Selector" -srcfolder dmg -ov -format UDZO Vura-Selector.dmg
+          # hdiutil estimează greșit spațiul pentru aplicații mari („No space left on device”): îi dăm noi mărimea
+          SZ=$(( $(du -sm dmg | cut -f1) * 13 / 10 + 40 ))
+          hdiutil create -volname "Vura Selector" -srcfolder dmg -fs HFS+ -size ${SZ}m -ov -format UDZO Vura-Selector.dmg
       - uses: actions/upload-artifact@v4
         with:
           name: dmg
