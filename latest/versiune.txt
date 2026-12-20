@@ -1,9 +1,9 @@
-versiune=1.2.0
+versiune=1.3.0
 java=17
-sha256.VuraSelector.jar=9b2c21222fb9b59f2709ac0023afeac5b80bbde2b5b000078ac418e44383c4e8
-sha256.lame.jar=960d352e96b1d8ba2d44c36708aafa89b023adc281d3b1fea4810728e28894f3
+sha256.VuraSelector.jar=d2b0001598f24d51faed3e8fff92809c6eded6439e364b6d7c6fb8c5db3ac364
+sha256.lame.jar=cccec128066a88e2966f80866ccdc74de2d9fa8fe08ab9abe5837ffb2c82aa1a
 ---
-- Licență: la prima pornire programul cere emailul și cheia (cu internet), apoi o verifică singur
-- Numerele de sus arată câte piese mai ai de selectat
-- Scurtături proprii pentru tastatură și mouse (Logitech MX Master 3S)
-- Actualizare automată dintr-un clic
+- Butonul Info (i) din dreapta sus: ține mouse-ul peste orice buton sau setare și îți explică ce face
+- Ghid de început la prima pornire și la primul pachet (îl redeschizi din meniu › Ghid de început)
+- „copie pt. prieten” se numește acum „Copie a selecției”
+- Ecranul de început: „Selecția lunii, de la pachet la SSD”
