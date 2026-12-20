@@ -1,7 +1,8 @@
-versiune=1.3.2
+versiune=1.4.0
 java=17
-sha256.VuraSelector.jar=7649b75856cf770df3e02221adc6398c31631d8e6830332e68e38e50ea89cf27
-sha256.lame.jar=1ef45f601d37dbb72227050dc0b9a70164cb31f6e91d7edde2f2c0af8985839a
+sha256.VuraSelector.jar=ea053a333c3488270c90678b09462f2c445a7af16c8680a3358df2d4f0daff64
+sha256.lame.jar=aac4c5f57cc7333b4ebadb9c6cd539870e97739cc32d818a7f10d179206caf5e
 ---
-- Windows: în installer alegi unde instalezi programul (doar pentru tine sau pentru toți utilizatorii)
-- macOS: iconița are acum mărimea celorlalte aplicații din Dock
+- Secțiunea Cont (butonul cu omuleț din dreapta sus): licența ta, până când e activă, plățile și calculatoarele
+- Te poți deconecta, ca să intri cu alt cont (de exemplu cel plătit după perioada de probă)
+- Scoți singur un calculator vechi de pe licență, din Cont sau direct când activarea spune „Prea multe calculatoare”
