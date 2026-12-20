@@ -1,0 +1,6 @@
+LAME MP3 encoder — portarea Java „jump3r” (LAME 3.98.4), de Ken Händel, după sursele LAME
+(http://lame.sourceforge.net). Licență: GNU LGPL (vezi COPYING / LICENSE).
+
+Vura Selector o folosește NEMODIFICATĂ, ca bibliotecă separată (lame.jar), pentru conversia
+FLAC / WAV / AIFF → MP3. Sursa e luată din pachetul npm „lamejs-fixed” 1.2.2 (src/main/java),
+fără LameTest.java (test JUnit). Poți înlocui lame.jar cu altă versiune compatibilă.

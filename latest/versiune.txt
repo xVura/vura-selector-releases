@@ -1,0 +1,9 @@
+versiune=1.2.0
+java=17
+sha256.VuraSelector.jar=9b2c21222fb9b59f2709ac0023afeac5b80bbde2b5b000078ac418e44383c4e8
+sha256.lame.jar=960d352e96b1d8ba2d44c36708aafa89b023adc281d3b1fea4810728e28894f3
+---
+- Licență: la prima pornire programul cere emailul și cheia (cu internet), apoi o verifică singur
+- Numerele de sus arată câte piese mai ai de selectat
+- Scurtături proprii pentru tastatură și mouse (Logitech MX Master 3S)
+- Actualizare automată dintr-un clic

@@ -1,0 +1,25 @@
+#!/bin/bash
+# Lansatorul aplicației: alege Java potrivit (cip Apple sau Intel) și pornește programul.
+CONTENTS="$(cd "$(dirname "$0")/.." && pwd)"
+APP="$(cd "$CONTENTS/.." && pwd)"
+LOGDIR="$HOME/.vura-selector"
+mkdir -p "$LOGDIR"
+
+# Cip Apple (M1–M4)? Verificăm hardware-ul, nu doar „uname”, ca să meargă și sub Rosetta.
+if [ "$(sysctl -n hw.optional.arm64 2>/dev/null)" = "1" ]; then
+    RT="$CONTENTS/runtime/arm64"
+else
+    RT="$CONTENTS/runtime/x64"
+fi
+
+# Aplicația nu e semnată la Apple: după ce ai permis-o o dată, scoatem marcajul de „descărcat de pe internet”,
+# ca macOS să nu mai întrebe pentru Java-ul din interior.
+xattr -dr com.apple.quarantine "$APP" 2>/dev/null
+
+exec "$RT/bin/java" \
+    -Xdock:name="Vura Selector" \
+    -Xdock:icon="$CONTENTS/Resources/icon.icns" \
+    -Dapple.awt.application.name="Vura Selector" \
+    -Xss2m \
+    --add-exports=java.desktop/com.apple.eawt.event=ALL-UNNAMED \
+    -jar "$CONTENTS/app/VuraSelector.jar" "$@" 2>>"$LOGDIR/pornire.txt"

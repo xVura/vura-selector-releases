@@ -1,0 +1,86 @@
+# La fiecare versiune nouă (latest/versiune.txt schimbat): construiește arhivele complete și installerele,
+# cu Java inclus, și le publică în Releases, împreună cu fișierele pentru actualizarea automată.
+#   Vura-Selector-Setup.exe (Windows, Inno Setup) · Vura-Selector.dmg (macOS) · arhivele .zip
+name: Pachete
+on:
+  push:
+    branches: [main]
+    paths: ['latest/versiune.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  arhive:
+    runs-on: ubuntu-latest
+    outputs:
+      v: ${{ steps.v.outputs.v }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versiunea
+        id: v
+        run: echo "v=$(grep '^versiune=' latest/versiune.txt | cut -d= -f2)" >> "$GITHUB_OUTPUT"
+      - name: Arhive cu Java inclus
+        run: bash packaging/pachete.sh latest packaging "${{ steps.v.outputs.v }}" out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: arhive
+          path: |
+            out/Vura-Selector-Windows.zip
+            out/Vura-Selector-macOS.zip
+
+  windows:
+    needs: arhive
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: arhive
+      - name: Installer (Inno Setup)
+        shell: pwsh
+        run: |
+          Expand-Archive Vura-Selector-Windows.zip -DestinationPath out\pachete
+          if (-not (Test-Path "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe")) { choco install innosetup -y --no-progress }
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" "/DVersion=${{ needs.arhive.outputs.v }}" "/DSource=$PWD\out\pachete\Vura Selector Windows" "/DOutDir=$PWD\out" packaging\win\installer.iss
+      - uses: actions/upload-artifact@v4
+        with:
+          name: setup
+          path: out/Vura-Selector-Setup.exe
+
+  mac:
+    needs: arhive
+    runs-on: macos-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: arhive
+      - name: Imagine disc (.dmg)
+        run: |
+          mkdir -p dmg && cd dmg && unzip -q ../Vura-Selector-macOS.zip && ln -s /Applications Applications && cd ..
+          hdiutil create -volname "Vura Selector" -srcfolder dmg -ov -format UDZO Vura-Selector.dmg
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dmg
+          path: Vura-Selector.dmg
+
+  release:
+    needs: [arhive, windows, mac]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: art
+          merge-multiple: true
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V="${{ needs.arhive.outputs.v }}"
+          sed -n '/^---$/,$p' latest/versiune.txt | tail -n +2 > note.txt
+          F="art/Vura-Selector-Setup.exe art/Vura-Selector.dmg art/Vura-Selector-Windows.zip art/Vura-Selector-macOS.zip latest/versiune.txt latest/VuraSelector.jar latest/lame.jar"
+          if gh release view "v$V" >/dev/null 2>&1; then
+            gh release upload "v$V" $F --clobber
+          else
+            gh release create "v$V" --title "Vura Selector $V" --notes-file note.txt --latest $F
+          fi

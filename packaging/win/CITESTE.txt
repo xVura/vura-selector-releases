@@ -1,0 +1,116 @@
+VURA SELECTOR — varianta pentru Windows, cu Java inclus
+
+PORNIRE
+1. Dezarhivează toată arhiva (click dreapta > Extract All). Nu porni din interiorul arhivei.
+2. Dublu-click pe „Vura Selector.exe”. Nu trebuie instalat nimic.
+   Dacă apare „Windows protected your PC”: More info > Run anyway (programul nu e semnat digital).
+Folderele „app” și „runtime” trebuie să rămână lângă .exe.
+
+CUM LUCREZI
+- Tragi folderul pachetului în fereastră. Sus, la mijloc: Hituri / Necunoscute / Respinse /
+  Dubluri / Trimise. În stânga: numele pachetului și genurile (Tab = următorul gen).
+  În mijloc: piesele. Jos: spectrul (ca în Spek) — click pe spectru = pornește de acolo.
+- În dreapta e un Explorer. Implicit folderele stau unele sub altele (le vezi pe toate);
+  din Setări (rotița din dreapta sus) poți trece pe taburi.
+    „+ Încă un folder” / + deschide încă unul · click pe el îl face activ (pentru Enter) · X îl închide
+    dublu-click pe folder = intri · săgeata ← înapoi · ↑ un nivel mai sus
+    click pe o bucată din cale = sari acolo · iconița cu + = folder nou
+    dublu-click pe o piesă din Explorer = o asculți (ca să compari cu ce ai deja acolo)
+- Trimiți piesa cu mouse-ul: o tragi din listă peste
+    · lista din dreapta  → intră în folderul deschis,
+    · un subfolder        → intră în subfolderul ăla,
+    · un alt tab          → intră în folderul tabului respectiv.
+  Piesa dispare din listă imediat și poți trece la următoarea; mutarea (plus copia pentru
+  prieten) se face în fundal. Când e gata apare sus în dreapta „✓ Mutat în …” cu verde.
+- Din tastatură: Enter = în folderul tabului activ · 1–9 = în folderul tabului 1–9
+  Space ascultă · Backspace nu păstrez · ↑↓ altă piesă · ←→ derulează · Ctrl+Z anulează.
+- Folderele deschise rămân salvate pentru data viitoare.
+- Înainte de mutare, programul se uită dacă în folder există deja o piesă cu nume asemănător
+  (altă versiune / alt remix). Dacă da, te întreabă; Enter = „Nu muta” (implicit).
+  Poți asculta piesa existentă direct din fereastra aia.
+
+CONVERSIE ÎN MP3 (FLAC / WAV / AIFF)
+- Comutatorul „lossless → MP3 320” din stânga jos. Pornit: când trimiți un FLAC, WAV sau AIFF, piesa dispare
+  imediat din listă și se convertește în fundal în MP3 320 kbps (calitate mare, ca „lame -h”). În folder (și în
+  copia pentru prieten) ajunge doar MP3-ul, cu titlu, artist, gen, an, BPM, tonalitate și copertă.
+- Tu continui să selectezi; în stânga jos vezi „Convertesc în MP3: N” cât timp lucrează.
+- Originalul rămâne în pachet și pleacă la coș la „Termină pachetul”, cu restul. Ctrl+Z șterge MP3-ul.
+- Dacă închizi programul în timpul unei conversii, poți aștepta sau „Închide acum”: piesele neterminate
+  rămân netrimise și le reiei data viitoare.
+- Encoderul MP3 e LAME (portarea Java „jump3r”), licență LGPL, în fișierul separat app/lame.jar
+  (licența completă în folderul LAME). http://lame.sourceforge.net
+
+FĂRĂ INTERNET
+- Programul merge și fără internet. Verifică conexiunea în câteva secunde; dacă nu e, analizează doar
+  calitatea, iar piesele apar la „Necunoscute” (sus scrie „fără internet”). Popularitatea deja aflată
+  în ultimele 20 de zile e ținută minte și apare și offline.
+
+FORMATE
+- MP3, FLAC, WAV și AIFF / AIFF-C (16, 24, 32 de biți, float, orice frecvență): toate se ascultă,
+  au spectru și verificare de calitate. Un FLAC / WAV / AIFF făcut dintr-un MP3 e prins ca „fals”
+  (sunetul se oprește la 16 kHz, de exemplu).
+- Tonalitatea și BPM-ul lipite la coada titlului („How Good 4a 130”) sunt scoase din titlu, ca să
+  meargă căutarea pe Deezer, și apar în rândul al doilea: „Avenue · 4A · 130 BPM”.
+
+TASTATURA NUMERICĂ (din dreapta)
+- 1–9 = trimite în folderul 1–9 · 0 = ascultă / oprește · , = nu păstrez
+  Enter = folderul activ · + / − = piesa următoare / precedentă
+- Merge și cu NumLock oprit. Săgețile obișnuite rămân pentru navigare.
+
+EXPLORER-UL DIN DREAPTA
+- În fiecare folder, piesele sunt în ordinea adăugării: cele adăugate cel mai recent sus
+  (folderele rămân deasupra, în ordine alfabetică). În dreapta vezi când a fost adăugată
+  fiecare piesă; cele de azi sunt colorate.
+
+PAUZĂ ȘI CONTINUARE
+- Tot ce faci într-un pachet se salvează singur, după fiecare piesă: ce ai trimis, ce ai
+  sărit, genul și piesa la care erai, timpul lucrat.
+- Butonul ⏸ din bara de sus (sau Ctrl+P, sau meniul ☰ › Ia o pauză) termină întâi mutările
+  în curs, apoi îți arată ce ai făcut. De acolo poți închide programul.
+- Și dacă închizi direct fereastra, programul așteaptă să ajungă pe SSD piesa care se muta,
+  apoi salvează și se închide.
+- Data viitoare, pe ecranul de start apare „Continuă de unde ai rămas” (până la 3 pachete).
+  Te întoarce la același gen și la aceeași piesă; Ctrl+Z merge și pentru piesele trimise
+  înainte de pauză. Butonul × de lângă un pachet doar îl uită, nu șterge nicio piesă.
+- Când termini pachetul („Termină pachetul”), dispare din listă.
+
+SCURTĂTURI PROPRII ȘI MOUSE (LOGITECH MX MASTER 3S)
+- Setări › Scurtături: pe lângă scurtăturile implicite (scrise cu gri) poți lega
+  orice acțiune de o tastă, o combinație sau un buton de mouse. Apeși „+” pe rândul
+  acțiunii, apoi tasta sau butonul. Clic pe o scurtătură de-a ta = o ștergi.
+  Esc = renunți.
+- „Presetare MX Master 3S” leagă rotița apăsată (ascultă / oprește) și rotița
+  laterală (derulează −10 s / +10 s), apoi îți cere să apeși pe rând:
+    Înapoi (butonul lateral din spate)  → nu păstrez
+    Înainte (butonul lateral din față)  → trimite în folderul activ
+  Le prinde oricum le trimite Logi Options+: ca butoane de mouse, ca taste
+  „Browser Back / Forward” (Windows) sau ca gesturi de glisare (Mac).
+- Butonul de gesturi (sub degetul mare) nu ajunge direct la programe. În Logi
+  Options+ alege pentru el „Keystroke” → F13 (sau F14–F19), apoi în Vura Selector
+  apasă „+” și butonul. La fel faci și dacă rotița laterală nu e prinsă pe
+  calculatorul tău: dă-i în Options+ tastele F15 / F16.
+- Dacă un buton nu ajunge deloc la program, fereastra de captură îți spune după
+  câteva secunde: atunci îi dai în Options+ „Keystroke” → F13 / F14 și îl prinzi din nou.
+
+BIBLIOTECA (verificare instantă)
+- Setări > „Biblioteca ta” > Adaugă folder… → alege SSD-ul (sau F:\muzica).
+  Prima dată programul citește titlurile tuturor pieselor (durează câteva minute, în fundal,
+  poți lucra între timp). Apoi ține minte și citește doar ce e nou.
+- La mutare îți arată și dacă piesa există deja în ALT folder de pe SSD.
+- La analiza pachetului, piesele pe care le ai deja apar la „Dubluri”.
+- Prinde și nume scrise altfel: „Titlu - Artist”, fără liniuță, cu _ în loc de spații,
+  cu numere în față, cu artistul scurtat („Salam” = „Florin Salam”), sau doar cu titlul,
+  fără artist („Hora.mp3” = „DJ Sorin - Hora.mp3”).
+
+MENIU ȘI SETĂRI
+- ☰ (dreapta sus): pachet nou, raport CSV, termină pachetul, scurtături (F1).
+- Rotița: setări — mărimea interfeței, culoarea, de unde pornește pre-ascultarea,
+  verificarea variantelor, biblioteca, pragurile de calitate, pragul de hit, Deezer,
+  copia pentru prieten, Rekordbox. (Nu mai există durată maximă — mixurile lungi trec.)
+
+FINAL
+- „Termină pachetul”: face (opțional) arhiva .zip pentru prieten și mută restul pieselor
+  netrimise în Coșul de gunoi (Recycle Bin), de unde le poți recupera.
+
+Dacă apare vreo eroare: C:\Users\<numele tău>\.vura-selector\eroare.txt
+Java-ul inclus (folderul runtime) e OpenJDK, cu licența în runtime\legal.

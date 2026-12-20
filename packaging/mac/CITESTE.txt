@@ -1,0 +1,76 @@
+VURA SELECTOR pentru macOS
+==========================
+
+Merge pe orice Mac cu macOS 11 (Big Sur) sau mai nou: și pe cele cu cip Apple (M1, M2, M3, M4),
+și pe cele cu Intel. Java e inclus, nu trebuie instalat nimic.
+
+INSTALARE
+1. Dezarhivează (dublu-click pe zip) și trage „Vura Selector” în folderul Aplicații.
+2. Prima pornire: aplicația nu e înregistrată la Apple (asta costă 99 $ pe an), așa că macOS
+   o blochează la început. O deblochezi o singură dată, în unul din două feluri:
+
+   a) Dublu-click pe aplicație → apare mesajul că nu poate fi verificată → „Gata”.
+      Apoi: Setări de sistem › Confidențialitate și securitate › jos de tot,
+      la „Vura Selector a fost blocat” → „Deschide oricum” → confirmi cu parola.
+
+   b) Sau, mai rapid, deschide Terminal și lipește:
+         xattr -cr "/Applications/Vura Selector.app"
+      apoi pornește aplicația normal.
+
+   După asta pornește direct, cu dublu-click, de fiecare dată.
+
+CE E DIFERIT PE MAC
+- Scurtăturile cu Ctrl sunt cu ⌘: ⌘Z anulează, ⌘P pauză, ⌘F caută, ⌘1–⌘5 taburile, ⌘, setările.
+- ⌘Q închide ca și butonul roșu: întâi termină mutarea în curs și salvează unde ai rămas.
+- În Explorer, „Acest Mac” îți arată discurile (Macintosh HD, SSD-ul extern) și Desktop / Muzică /
+  Descărcări / Documente. Calea apare scurt: Mac › SSD › muzica.
+- Backspace (tasta „delete” de pe Mac) = nu păstrez. Tastatura numerică 1–9 merge și aici.
+- Piesele aruncate la final ajung în Coș (Trash), ca pe Windows în Coșul de gunoi.
+
+CONVERSIE ÎN MP3 (FLAC / WAV / AIFF)
+- Comutatorul „lossless → MP3 320” din stânga jos. Pornit: când trimiți un FLAC, WAV sau AIFF, piesa dispare
+  imediat din listă și se convertește în fundal în MP3 320 kbps (calitate mare, ca „lame -h”). În folder (și în
+  copia pentru prieten) ajunge doar MP3-ul, cu titlu, artist, gen, an, BPM, tonalitate și copertă.
+- Tu continui să selectezi; în stânga jos vezi „Convertesc în MP3: N” cât timp lucrează.
+- Originalul rămâne în pachet și pleacă la coș la „Termină pachetul”, cu restul. Ctrl+Z șterge MP3-ul.
+- Dacă închizi programul în timpul unei conversii, poți aștepta sau „Închide acum”: piesele neterminate
+  rămân netrimise și le reiei data viitoare.
+- Encoderul MP3 e LAME (portarea Java „jump3r”), licență LGPL, în fișierul separat app/lame.jar
+  (licența completă în Vura Selector.app › Contents › Resources › LAME). http://lame.sourceforge.net
+
+FĂRĂ INTERNET
+- Programul merge și fără internet. Verifică conexiunea în câteva secunde; dacă nu e, analizează doar
+  calitatea, iar piesele apar la „Necunoscute” (sus scrie „fără internet”). Popularitatea deja aflată
+  în ultimele 20 de zile e ținută minte și apare și offline.
+
+FORMATE
+- MP3, FLAC, WAV și AIFF / AIFF-C (16, 24, 32 de biți, float, orice frecvență): toate se ascultă,
+  au spectru și verificare de calitate. Un FLAC / WAV / AIFF făcut dintr-un MP3 e prins ca „fals”
+  (sunetul se oprește la 16 kHz, de exemplu).
+- Tonalitatea și BPM-ul lipite la coada titlului („How Good 4a 130”) sunt scoase din titlu, ca să
+  meargă căutarea pe Deezer, și apar în rândul al doilea: „Avenue · 4A · 130 BPM”.
+
+DACĂ NU PORNEȘTE
+Trimite-mi fișierele din folderul ascuns .vura-selector din folderul tău de utilizator
+(în Finder: ⌘⇧G, scrie  ~/.vura-selector  și Enter): eroare.txt și pornire.txt.
+
+Restul (pauză, bibliotecă, verificarea variantelor, Deezer) funcționează la fel ca pe Windows.
+
+SCURTĂTURI PROPRII ȘI MOUSE (LOGITECH MX MASTER 3S)
+- Setări › Scurtături: pe lângă scurtăturile implicite (scrise cu gri) poți lega
+  orice acțiune de o tastă, o combinație sau un buton de mouse. Apeși „+” pe rândul
+  acțiunii, apoi tasta sau butonul. Clic pe o scurtătură de-a ta = o ștergi.
+  Esc = renunți.
+- „Presetare MX Master 3S” leagă rotița apăsată (ascultă / oprește) și rotița
+  laterală (derulează −10 s / +10 s), apoi îți cere să apeși pe rând:
+    Înapoi (butonul lateral din spate)  → nu păstrez
+    Înainte (butonul lateral din față)  → trimite în folderul activ
+  Le prinde oricum le trimite Logi Options+: ca butoane de mouse, ca taste
+  „Browser Back / Forward” (Windows) sau ca gesturi de glisare (Mac).
+- Butonul de gesturi (sub degetul mare) nu ajunge direct la programe. În Logi
+  Options+ alege pentru el „Keystroke” → F13 (sau F14–F19), apoi în Vura Selector
+  apasă „+” și butonul. La fel faci și dacă rotița laterală nu e prinsă pe
+  calculatorul tău: dă-i în Options+ tastele F15 / F16.
+- Dacă un buton nu ajunge deloc la program, fereastra de captură îți spune după
+  câteva secunde: atunci îi dai în Options+ „Keystroke” → F13 / F14 și îl prinzi din nou.
+
