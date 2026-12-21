@@ -22,8 +22,8 @@ INSTALARE
 CE E DIFERIT PE MAC
 - Scurtăturile cu Ctrl sunt cu ⌘: ⌘Z anulează, ⌘P pauză, ⌘F caută, ⌘1–⌘5 taburile, ⌘, setările.
 - ⌘Q închide ca și butonul roșu: întâi termină mutarea în curs și salvează unde ai rămas.
-- În Explorer, „Acest Mac” îți arată discurile (Macintosh HD, SSD-ul extern) și Desktop / Muzică /
-  Descărcări / Documente. Calea apare scurt: Mac › SSD › muzica.
+- În Explorer, „Acest Mac” îți arată discurile (Macintosh HD, discurile externe) și Desktop / Muzică /
+  Descărcări / Documente. Calea apare scurt: Mac › Disc › muzica.
 - Backspace (tasta „delete” de pe Mac) = nu păstrez. Tastatura numerică 1–9 merge și aici.
 - Piesele aruncate la final ajung în Coș (Trash), ca pe Windows în Coșul de gunoi.
 

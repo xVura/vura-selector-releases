@@ -67,7 +67,7 @@ PAUZĂ ȘI CONTINUARE
   sărit, genul și piesa la care erai, timpul lucrat.
 - Butonul ⏸ din bara de sus (sau Ctrl+P, sau meniul ☰ › Ia o pauză) termină întâi mutările
   în curs, apoi îți arată ce ai făcut. De acolo poți închide programul.
-- Și dacă închizi direct fereastra, programul așteaptă să ajungă pe SSD piesa care se muta,
+- Și dacă închizi direct fereastra, programul așteaptă să ajungă în folder piesa care se muta,
   apoi salvează și se închide.
 - Data viitoare, pe ecranul de start apare „Continuă de unde ai rămas” (până la 3 pachete).
   Te întoarce la același gen și la aceeași piesă; Ctrl+Z merge și pentru piesele trimise
@@ -93,10 +93,10 @@ SCURTĂTURI PROPRII ȘI MOUSE (LOGITECH MX MASTER 3S)
   câteva secunde: atunci îi dai în Options+ „Keystroke” → F13 / F14 și îl prinzi din nou.
 
 BIBLIOTECA (verificare instantă)
-- Setări > „Biblioteca ta” > Adaugă folder… → alege SSD-ul (sau F:\muzica).
+- Setări > „Biblioteca ta” > Adaugă folder… → alege folderul sau discul cu muzica ta (ex. D:\Muzica).
   Prima dată programul citește titlurile tuturor pieselor (durează câteva minute, în fundal,
   poți lucra între timp). Apoi ține minte și citește doar ce e nou.
-- La mutare îți arată și dacă piesa există deja în ALT folder de pe SSD.
+- La mutare îți arată și dacă piesa există deja în ALT folder al tău.
 - La analiza pachetului, piesele pe care le ai deja apar la „Dubluri”.
 - Prinde și nume scrise altfel: „Titlu - Artist”, fără liniuță, cu _ în loc de spații,
   cu numere în față, cu artistul scurtat („Salam” = „Florin Salam”), sau doar cu titlul,

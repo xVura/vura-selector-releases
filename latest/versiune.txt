@@ -1,8 +1,6 @@
-versiune=1.4.0
+versiune=1.4.1
 java=17
-sha256.VuraSelector.jar=ea053a333c3488270c90678b09462f2c445a7af16c8680a3358df2d4f0daff64
-sha256.lame.jar=aac4c5f57cc7333b4ebadb9c6cd539870e97739cc32d818a7f10d179206caf5e
+sha256.VuraSelector.jar=25558726fc2e90e2db8fe682a54c210200c825d1c0abe086d0a9afed13847656
+sha256.lame.jar=0167cf37b59327c8283f6f4d3b03d901710b548cdc741a594ce381bc478ec338
 ---
-- Secțiunea Cont (butonul cu omuleț din dreapta sus): licența ta, până când e activă, plățile și calculatoarele
-- Te poți deconecta, ca să intri cu alt cont (de exemplu cel plătit după perioada de probă)
-- Scoți singur un calculator vechi de pe licență, din Cont sau direct când activarea spune „Prea multe calculatoare”
+- Textele programului nu mai presupun un SSD: trimiți piesele în folderele tale, oriunde ar fi (pe laptop, pe un disc extern)
