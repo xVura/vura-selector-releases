@@ -86,7 +86,7 @@ jobs:
         run: |
           V="${{ needs.arhive.outputs.v }}"
           sed -n '/^---$/,$p' latest/versiune.txt | tail -n +2 > note.txt
-          F="art/Vura-Selector-Setup.exe art/Vura-Selector.dmg art/Vura-Selector-Windows.zip art/Vura-Selector-macOS.zip latest/versiune.txt latest/VuraSelector.jar latest/lame.jar"
+          F="art/Vura-Selector-Setup.exe art/Vura-Selector.dmg art/Vura-Selector-Windows.zip art/Vura-Selector-macOS.zip latest/versiune.txt latest/VuraSelector.jar latest/lame.jar latest/sqlite.jar"
           if gh release view "v$V" >/dev/null 2>&1; then
             gh release upload "v$V" $F --clobber
           else

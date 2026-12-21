@@ -1,10 +1,10 @@
-versiune=2.0.0
+versiune=2.1.0
 java=17
-sha256.VuraSelector.jar=016d852258c14e2846e7f725be75250ba58ad168b170a214e19903e8174139fa
-sha256.lame.jar=acf64a9932420072d6b52d678941cd13c343c54f7c7ffadffbee225e67ffb472
+sha256.VuraSelector.jar=a3c5c89eb8e8fbee95f0f61d8151bb5b7ea267c7d5112620d08aacb62163bb06
+sha256.lame.jar=c58f231660c444adf8b2ccc208ebcf174b4e69f6aa41e791e0efb4ff54f8f29b
+sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-- Nou: tabul „Dubluri în bibliotecă”. Alegi colecția Rekordbox (XML) sau un folder și îți arăt fiecare piesă pe care o ai de mai multe ori: copii, alt format sau alte versiuni (Extended, Radio Edit, Clean, Intro). Remixurile rămân piese separate.
-- La fiecare piesă alegi ce versiuni rămân. Îți propun eu: întâi versiunea din playlisturi și cu cue-uri, apoi calitatea (fișierele „umflate” sunt marcate).
-- Ce nu păstrezi merge la Coș, de unde poți recupera oricând.
-- Pentru Rekordbox fac un XML cu playlisturile tale, în care versiunea păstrată ia locul celei scoase, și îți arăt pașii de import.
-- Alegerile se țin minte, așa că poți verifica biblioteca în mai multe zile.
+- Dubluri în bibliotecă (Beta): nouă sursă, „Baza de date Rekordbox · direct”. Versiunea păstrată ia locul celei scoase peste tot în Rekordbox: în playlisturi, în istoric și în My Tag, iar intrarea scoasă dispare din colecție.
+- Redările se adună pe versiunea păstrată, ratingul rămâne cel mai mare, iar la copiile identice cue-urile trec pe versiunea păstrată dacă ea n-are.
+- Rekordbox trebuie să fie închis. Înainte de orice schimbare fac o copie de siguranță a bazei de date, pe care o pui înapoi cu butonul „Copii”.
+- Poți lucra și pe o copie a bazei de date, de exemplu adusă de pe alt calculator: atunci se schimbă doar copia, iar Rekordbox de pe calculatorul tău rămâne neatins.

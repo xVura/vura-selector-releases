@@ -32,7 +32,7 @@ WORK=$(mktemp -d)
 W="$WORK/Vura Selector Windows"
 mkdir -p "$W/app" "$W/LAME"
 cp "$P/win/Vura Selector.exe" "$P/win/CITESTE.txt" "$W/"
-cp "$JARS/VuraSelector.jar" "$JARS/lame.jar" "$W/app/"
+cp "$JARS/VuraSelector.jar" "$JARS/lame.jar" "$JARS/sqlite.jar" "$W/app/"
 cp "$P"/LAME/* "$W/LAME/"
 cp -r "$RT_WIN" "$W/runtime"
 (cd "$WORK" && rm -f "$OUT/Vura-Selector-Windows.zip" && zip -qr "$OUT/Vura-Selector-Windows.zip" "Vura Selector Windows")
@@ -45,7 +45,7 @@ sed -e "s|<key>CFBundleShortVersionString</key><string>[^<]*</string>|<key>CFBun
 cp "$P/mac/vura-selector" "$A/MacOS/" && chmod +x "$A/MacOS/vura-selector"
 cp "$P/icon.icns" "$A/Resources/icon.icns"
 cp "$P"/LAME/* "$A/Resources/LAME/"
-cp "$JARS/VuraSelector.jar" "$JARS/lame.jar" "$A/app/"
+cp "$JARS/VuraSelector.jar" "$JARS/lame.jar" "$JARS/sqlite.jar" "$A/app/"
 cp -a "$RT_ARM" "$A/runtime/arm64"; cp -a "$RT_X64" "$A/runtime/x64"
 chmod +x "$A"/runtime/*/bin/* 2>/dev/null || true
 chmod +x "$A"/runtime/*/lib/jspawnhelper 2>/dev/null || true
