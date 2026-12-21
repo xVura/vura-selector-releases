@@ -1,6 +1,7 @@
-versiune=1.4.1
+versiune=1.4.2
 java=17
-sha256.VuraSelector.jar=25558726fc2e90e2db8fe682a54c210200c825d1c0abe086d0a9afed13847656
-sha256.lame.jar=0167cf37b59327c8283f6f4d3b03d901710b548cdc741a594ce381bc478ec338
+sha256.VuraSelector.jar=ee177dc5ccb8b18886c7574887a19ae3132f29215327c4a328fd6d91bb6bf7da
+sha256.lame.jar=81d9c147c197cfd441db74ea15f7474e98c6a9fbcc2cd17827d8745801b5aef9
 ---
-- Textele programului nu mai presupun un SSD: trimiți piesele în folderele tale, oriunde ar fi (pe laptop, pe un disc extern)
+- Sugerează o funcție: din meniu sau din Cont îmi scrii ce ți-ar plăcea să facă programul; sugestia ajunge direct la Vura Studios
+- „Prelungește licența” duce la prețul de pe vura.ro
