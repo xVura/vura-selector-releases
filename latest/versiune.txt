@@ -1,7 +1,8 @@
-versiune=1.4.2
+versiune=1.5.0
 java=17
-sha256.VuraSelector.jar=ee177dc5ccb8b18886c7574887a19ae3132f29215327c4a328fd6d91bb6bf7da
-sha256.lame.jar=81d9c147c197cfd441db74ea15f7474e98c6a9fbcc2cd17827d8745801b5aef9
+sha256.VuraSelector.jar=70090901f62660f4e334077672ea23fcb60cfdbb918672ffabfb74af57a337bd
+sha256.lame.jar=8f2e97725b2ccd5b8b8ad7d10380162b446a730155b438549e230aac3215c2cf
 ---
-- Sugerează o funcție: din meniu sau din Cont îmi scrii ce ți-ar plăcea să facă programul; sugestia ajunge direct la Vura Studios
-- „Prelungește licența” duce la prețul de pe vura.ro
+- Statisticile pachetului la final: câte piese ai păstrat și aruncat, câte dubluri și fișiere false a prins programul singur, timpul lucrat și cel economisit
+- Cont › Statisticile tale: totalul lunii și de la început (pachete, piese, dubluri evitate, timp)
+- Cont › Adu un prieten: codul tău de recomandare; când un prieten cumpără cu el, primiți amândoi o lună în plus
