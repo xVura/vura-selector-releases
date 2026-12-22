@@ -1,7 +1,7 @@
-versiune=2.1.8
+versiune=2.1.9
 java=17
-sha256.VuraSelector.jar=882e2d44089fa3e9cd76fc6b96cd7e68ca418c2bfe10f66a40908c906b618987
-sha256.lame.jar=e9655e618d30fab30d9efcf04be694fd1d051f817e65e72205cd8f14ff3417dd
+sha256.VuraSelector.jar=7f71830d43c72940b53144c48b49c5def499a6ec611717bd8e12505f94beb283
+sha256.lame.jar=9cf442c66716958fc5388fccee544bc3c2eac24cda2a0bfbde9d37614fb1f03b
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-- Siguranță: înlocuirea directă în baza de date folosită de Rekordbox e oprită temporar, până lămuresc o problemă raportată (după înlocuire nu se mai puteau adăuga piese în playlisturi). Restaurarea copiilor de siguranță (Copii › Pune înapoi) merge în continuare. Până atunci folosește exportul XML.
+- Dubluri în bibliotecă › Copii: fiecare copie de siguranță a bazei de date Rekordbox e verificată și apare ca „întreagă ✓” sau „deteriorată, n-o folosi”, ca să pui înapoi una sigură.
