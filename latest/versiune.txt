@@ -1,14 +1,11 @@
-versiune=2.3.0
+versiune=2.3.1
 java=17
-sha256.VuraSelector.jar=94659cfe106322e3086a3fad30bf7c911f6a4e75ef1b9fcf3ead1dc8d3a570c2
-sha256.lame.jar=c47f854f3f27468407a7743eab6552ff0c69c36053a9c7c197d9ee8038a9c90c
+sha256.VuraSelector.jar=4f93e6eddedfe15656d58b36f041de0e749c472b507554799e02a862685b195b
+sha256.lame.jar=cfb25ca349184108462e0f0c6468b8a0f059c8a4aae60bb08b13cc7da0ca28dc
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-„Dubluri în bibliotecă” e mult mai simplu: patru pași, un singur buton de început.
+„Dubluri în bibliotecă” începe acum cu folderul: alegi un folder sau tot discul cu muzică și pornești.
 
-• Îmi arăți unde e master.db (de obicei îl găsesc singur).
-• Pun două fișiere pe Desktop: copia în care lucrez și un backup. master.db rămâne neatins.
-• La final alegi tu: „Înlocuiește master.db” sau „Nu acum”.
-• „Am probleme”: pun backupul la loc și îți pregătesc un mail către noi.
-• Nou, pentru cine mută biblioteca între un Mac și un laptop cu Windows: „Mac ↔ Windows” potrivește căile pieselor cu calculatorul pe care ești.
-• Exportul XML și folderul simplu sunt acum la „Fără master.db”.
+• Biblioteca Rekordbox e a doua opțiune, cu cei patru pași: copie, backup, verificare, înlocuire.
+• La fiecare opțiune vezi avantajele și dezavantajele.
+• Verificarea neterminată o continui din primul card.
