@@ -1,7 +1,8 @@
-versiune=2.1.5
+versiune=2.1.6
 java=17
-sha256.VuraSelector.jar=ab865037f8849a87722c524e70f85c97834860a9f6348c557249bde3e5288c4f
-sha256.lame.jar=10d62ebe3f8627d26a15fd6a733a5f31a96bd49b7ee8d35d9ae50dc0e417f674
+sha256.VuraSelector.jar=e74a9934c569708788931caba2eb065640eb39d3111446cce7449b58c66a5fcb
+sha256.lame.jar=a289a243f95894e4a8925763fa333df72f8b1c40b6faf79c505ea7c37acc48b8
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-- Dubluri în bibliotecă: clic pe „N playlisturi ▾” de lângă o versiune deschide lista playlisturilor în care e, cu folderele lor (de ex. „Nunti › Dans & hore”).
+- Dubluri în bibliotecă: buton „Pauză”. Alegerile se salvează singure la fiecare piesă, iar când revii (chiar după ce închizi programul) apeși „Continuă verificarea”. Reiau aceeași bibliotecă și sar la prima piesă neverificată.
+- Piesele verificate rămân la „Verificate” și la scanările următoare, deci nu mai treci încă o dată prin ele. O piesă redevine „de verificat” doar dacă îi apare o versiune nouă.
