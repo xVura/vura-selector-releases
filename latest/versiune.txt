@@ -1,10 +1,9 @@
-versiune=2.4.3
+versiune=2.4.4
 java=17
-sha256.VuraSelector.jar=ade950fa28cd9977fcb78a63719e4329c2745b84ac317b6ffcade2960f96af57
-sha256.lame.jar=02e059ee20fa8160998abde61ac705b3b89cf46bf76a113a2c4cbeaece67f147
+sha256.VuraSelector.jar=90b54e53414bd971976ca855f69958fed948bbcb4b47b7fff7551744ddaa8a83
+sha256.lame.jar=33fd4608ed1bd35537cb5328118524a6c6166a815c884c3102da3dd1a798e341
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-- Serato: nu mai apare „modificări nesalvate” când nu e cazul, nici după ce pui backupul la loc
-- Serato: dacă o piesă sau un crate nu e încă scris pe disc, îți spun care
-- Alegerile făcute în Traktor nu mai apar ca verificate în Serato, și invers
-- Dacă programul de DJ e deschis, îți cer să-l închizi, ca să caut în biblioteca la zi
+- Serato: piesele din iTunes / Apple Music nu mai apar ca „nescrise pe disc”
+- Dacă ai ales „Continuă oricum”, nu te mai întreb din nou pentru aceleași piese
+- Titlurile în coreeană, japoneză și alte alfabete se văd corect
