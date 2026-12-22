@@ -1,7 +1,8 @@
-versiune=2.4.5
+versiune=2.5.0
 java=17
-sha256.VuraSelector.jar=045d12ce058d1cae0bebe49aa9f73203110e57448c20d21fe59174c50d5df494
-sha256.lame.jar=79336152aaab668f00c1057406bb2870571ecc4c2a1f7dc596a9398a8b079337
+sha256.VuraSelector.jar=6452316c7f37381b6a7a402d22e04bb61af96467a404e649dcbf703e1d934374
+sha256.lame.jar=a503602f3722e0fe2d502b1f7b62188179ee86b9936020ba8c1816d76c838d35
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-- Dubluri: „Piesă (Artist invitat)” e recunoscută ca aceeași piesă cu „Artist cu Artist invitat - Piesă”, și în edituri
+- Dubluri: ghid scurt la prima deschidere, pe ecranul de început și pe lista de piese (îl redeschizi din meniu › Ghid de început)
+- Dubluri: „Nu păstra niciuna” (sau tasta 0) scoate toate versiunile unei piese; propunerile rămân ca înainte
