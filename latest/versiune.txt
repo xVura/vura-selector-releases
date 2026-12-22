@@ -1,11 +1,7 @@
-versiune=2.2.2
+versiune=2.2.3
 java=17
-sha256.VuraSelector.jar=0c36053ff2991fc26556b7058e2e113e494dc482b94eefdfffacf4df84ceb781
-sha256.lame.jar=47dfa6ef800b04a5e686b3f256e66c86ee5f3a32824496b636b049e648ad7f01
+sha256.VuraSelector.jar=9f464f04b1929797fc94ca42deb534b519fbb284bb5d66493f472426ff9e8d72
+sha256.lame.jar=2855e54cd2a2d935cb34b230fd552fd78a7fe6886be350e5b1e8b247e3e6d916
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-La „Dubluri în bibliotecă” vezi acum avantajele și dezavantajele fiecărei opțiuni.
-
-• Baza de date Rekordbox, exportul XML și folderul: ce face fiecare singură și ce rămâne de făcut de tine.
-• „Fiecare versiune” sau „O singură versiune”: ce câștigi și ce pierzi.
-• „Scoate și fișierele de pe disc”: ce se întâmplă pornit și oprit.
+Textele despre copiile de siguranță sunt mai clare: cât loc ocupă și de unde le ștergi.
