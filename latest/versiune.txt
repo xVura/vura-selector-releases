@@ -1,11 +1,13 @@
-versiune=2.3.1
+versiune=2.4.0
 java=17
-sha256.VuraSelector.jar=4f93e6eddedfe15656d58b36f041de0e749c472b507554799e02a862685b195b
-sha256.lame.jar=cfb25ca349184108462e0f0c6468b8a0f059c8a4aae60bb08b13cc7da0ca28dc
+sha256.VuraSelector.jar=0a9c3e17a92e3b87dc588fbc624fa4141175b2652adad1370a6b41934ce1b5ff
+sha256.lame.jar=b5dbf9fa704f361e5fdf36e7a81b7a4cd83abf6b04e7eead22b181f30d35a4e7
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-„Dubluri în bibliotecă” începe acum cu folderul: alegi un folder sau tot discul cu muzică și pornești.
+„Dubluri în bibliotecă” merge acum și cu Traktor și Serato, pe același principiu ca la Rekordbox.
 
-• Biblioteca Rekordbox e a doua opțiune, cu cei patru pași: copie, backup, verificare, înlocuire.
-• La fiecare opțiune vezi avantajele și dezavantajele.
-• Verificarea neterminată o continui din primul card.
+• Alegi programul de DJ, iar eu găsesc biblioteca. Lucrez pe o copie de pe Desktop, cu backup alături.
+• Traktor: versiunea păstrată trece în playlisturi, cu redările și, dacă n-are, cu cue-urile celei scoase.
+• Serato: versiunea păstrată trece în crate-uri, și pe discurile externe. Propunerea ține cont de cue-urile din fișiere.
+• „Am probleme” pune la loc backupul, la fel ca la Rekordbox.
+• „Mac ↔ Windows” și „Backupuri” sunt acum în pagina Rekordbox.
