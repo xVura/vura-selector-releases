@@ -1,14 +1,12 @@
-versiune=2.2.0
+versiune=2.2.1
 java=17
-sha256.VuraSelector.jar=5800def0dee01e112e54cf6bbc0f90655debb3a67e06b72891c9e81c3691f5d4
-sha256.lame.jar=d39db89d6d33df582b60e3ccb2d196ad45c512349bb59646b2e9d3791bbfeb16
+sha256.VuraSelector.jar=b32970d3f9e6b82b99881a7fd36f1c68ac7b82ec71615185d55dbccb06a58025
+sha256.lame.jar=d8c5acb4916f7f0ebb7940df716c190608f24d056dde9613e08eba11bd9cbc4d
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-Înlocuirea directă în Rekordbox e activă din nou, rescrisă pentru siguranță.
+Înlocuirea se face direct în biblioteca Rekordbox, la locul ei.
 
-• Programul nu mai scrie în baza ta de date. Lucrează pe o copie, o verifică și abia apoi o pune în loc.
-• Dacă Rekordbox e deschis, așteaptă să îl închizi și continuă singur.
-• La final spui „Totul merge” sau „Am probleme”. „Am probleme” pune înapoi baza de date de dinainte, fișierele audio și waveform-urile mutate de Rekordbox.
-• Fișierele scoase ajung la Coș doar după ce apeși „Totul merge”.
-• Copiile de siguranță se numesc acum master_backup_22dec.db. Le vezi, le pui înapoi sau le ștergi din „Copii”.
-• O bază de date deteriorată e recunoscută de la început și nu e modificată.
+• Programul găsește singur biblioteca, și pe SSD: PIONEER › Master › master.db. Nu mai muți tu niciun fișier.
+• Dacă ai lucrat înainte pe o copie, trece singur pe biblioteca adevărată, cu alegerile păstrate.
+• Dacă ai o bibliotecă pe calculator și una pe SSD, o ia pe cea folosită ultima dată. O schimbi din „Alta”.
+• „Am probleme” pune înapoi copia de siguranță, tot direct în Master.
