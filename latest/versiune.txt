@@ -1,20 +1,12 @@
-versiune=3.0.0
+versiune=3.0.1
 java=17
-sha256.VuraSelector.jar=25e1a25bcd1011a3be41ea2687a1025c561bce111a1c2e6cd613c9f61a734170
-sha256.lame.jar=4c3f92ed2bd0d5cddae46b91e2800e45c2832edd6c8b3d20d94ed7f353da5327
+sha256.VuraSelector.jar=ff9f46833c5757ff1fa4cc70cb0b2f8a9e82538291a9ea408b5b209c8cdc5224
+sha256.lame.jar=fc8901ee6c5d21b618a82a89bf4f44ee8287a14a4f794cc390e35a6b93ea0448
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
-en=- Vura Selector now speaks English: choose your language the first time you open it and change it anytime in Settings
-en=- Duplicate search is out of Beta and included in the free trial
-en=- The Info button (i) now explains the whole duplicates section too
-en=- Suggestions & contact, top right: send us a suggestion or talk to us directly by phone, email or WhatsApp
-en=- Copy of the selection is now off by default; if you use it, turn it on at the bottom left or in Settings
-en=- Fixed: the Rekordbox, Traktor and Serato library screens show the explanations and the file button again
-en=- Fixed: the top buttons no longer overlap in narrow windows, and dialog text is no longer cut off
+en=- Change the language right from the menu (Română / English), now with flags
+en=- Duplicates: to keep no version of a track, just untick them all; the “Keep none” button is gone
+en=- The menu is more compact and fits in small windows too
 ---
-- Vura Selector e acum și în engleză: alegi limba la prima deschidere și o schimbi oricând din Setări
-- Căutarea de dubluri a ieșit din Beta și e inclusă și în perioada de probă
-- Butonul Info (i) explică acum și toată partea de dubluri
-- Sugestii și contact, dreapta sus: ne scrii o sugestie sau vorbești direct cu noi pe telefon, email ori WhatsApp
-- Copia selecției e oprită implicit; dacă o folosești, o pornești din stânga jos sau din Setări
-- Reparat: la bibliotecile Rekordbox, Traktor și Serato se văd din nou explicațiile și butonul de alegere a fișierului
-- Reparat: pe ferestre înguste butoanele de sus nu se mai suprapun, iar textele din ferestre nu se mai taie
+- Limba se schimbă direct din meniu (Română / English), cu steaguri
+- Dubluri: ca să nu păstrezi nicio versiune a unei piese, le debifezi pe toate; butonul „Nu păstra niciuna” a dispărut
+- Meniul e mai compact și încape întreg și pe ferestre mici
