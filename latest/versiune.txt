@@ -1,9 +1,7 @@
-versiune=2.1.4
+versiune=2.1.5
 java=17
-sha256.VuraSelector.jar=665c292dd81e516dff3c93b165685893cddbb2f11f027e9f2f86f80b1c12b99a
-sha256.lame.jar=0b581a9a0e43fcd0939ad76b2baf6ccb9d8a5ddf2c2ad44fcbd2f09f62f67403
+sha256.VuraSelector.jar=ab865037f8849a87722c524e70f85c97834860a9f6348c557249bde3e5288c4f
+sha256.lame.jar=10d62ebe3f8627d26a15fd6a733a5f31a96bd49b7ee8d35d9ae50dc0e417f674
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-- Dubluri în bibliotecă: la fiecare versiune care iese apare un buton „În Rekordbox, în locul ei: …”. Apeși pe el și alegi din listă versiunea păstrată care îi ia locul. Lângă buton scrie de ce e aleasă: aceeași versiune, ales de tine sau cea mai folosită.
-- La final ai butonul „Am probleme”, cu pașii de restaurare a bazei de date de dinainte: din program, cu „Pune înapoi acum”, sau de mână, dacă programul nu pornește.
-- Găsesc singur baza de date Rekordbox și când e mutată pe un SSD extern (PIONEER/Master/master.db), după setările Rekordbox.
+- Dubluri în bibliotecă: clic pe „N playlisturi ▾” de lângă o versiune deschide lista playlisturilor în care e, cu folderele lor (de ex. „Nunti › Dans & hore”).
