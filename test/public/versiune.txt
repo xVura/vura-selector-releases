@@ -1,7 +1,7 @@
 versiune=3.2.0
 java=17
-sha256.VuraSelector.jar=18ad1188f76de1a2755eef533883f5bb494f6a5feaac38cd26a27420db9405c2
-sha256.lame.jar=5e5dad6fa602733dbd1276adc1dbb2a1936bdea0f46a9a5998c308d2c3198aed
+sha256.VuraSelector.jar=29b966f46eb2040363aee46db8aa3ddae28f6ffffd7b8587ddfa739203e0f4f6
+sha256.lame.jar=0b29b874bdc58a489ca1d12b395c30c502eb83f6d8614999e9afc90968a87b96
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 en=- Guided first run: on first opening, the app gives you a small practice pack and you do the selecting, step by step
 en=- The same for duplicates: three practice tracks, you listen and choose which version stays

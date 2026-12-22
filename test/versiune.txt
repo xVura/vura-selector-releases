@@ -1,17 +1,13 @@
-versiune=3.1.2
+versiune=3.1.3
 publica=3.2.0
 java=17
-sha256.VuraSelector.jar=766be80b52a2b0182f9c6e9e228a50658de880352ec5979a66d7ed5ca8a9df0d
-sha256.lame.jar=6b58896f2e3eb8e3d7687aaddc695f692cc0ca49f63765f829feb3807a8ce38f
+sha256.VuraSelector.jar=8460804ae4364c93cb538b6b4b15d80b1e53defd724426f6138938d958705e5a
+sha256.lame.jar=3258e25818c8f6c3c55396218c3b61e07a11c89c2aeaf2b462d33862184ffd69
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
-en=- Guided first run: on first opening, the app gives you a small practice pack and you do the selecting, step by step
-en=- The same for duplicates: three practice tracks, you listen and choose which version stays
-en=- Run them again anytime from the menu. Your music and settings aren't touched
-en=- Volume in the menu: a slider in steps of 1, up to 100%; click the speaker to mute
-en=- An empty folder no longer stays at "Loading…"
+en=- Guided run: while you choose tracks, the spectrum and seek area are highlighted too, so you can jump through the track
+en=- Fixed: in duplicates, the guide got stuck if you pressed "Good, next" before choosing. Now it tells you what to do
+en=- If you cancel the confirmation at "Apply", the guide returns to the last step
 ---
-- Prima rundă ghidată: la prima deschidere, programul îți dă un pachet mic de probă și îl selectezi tu, pas cu pas
-- La fel la dubluri: trei piese de probă, tu asculți și tu alegi ce versiune rămâne
-- Rundele se reiau oricând din meniu. Muzica și setările tale nu se ating
-- Volum în meniu: glisor din 1 în 1, până la 100%; clic pe difuzor oprește sunetul
-- Un folder gol nu mai rămâne la „Se încarcă…”
+- Runda ghidată: cât alegi piesele, sunt luminate și spectrul cu derularea, ca să sari prin piesă
+- Reparat: la dubluri, ghidul se bloca dacă apăsai „Bun, următoarea” înainte să alegi. Acum îți spune ce ai de făcut
+- Dacă renunți la confirmarea de la „Aplică”, ghidul revine la ultimul pas
