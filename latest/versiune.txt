@@ -1,8 +1,10 @@
-versiune=2.5.0
+versiune=2.5.1
 java=17
-sha256.VuraSelector.jar=6452316c7f37381b6a7a402d22e04bb61af96467a404e649dcbf703e1d934374
-sha256.lame.jar=a503602f3722e0fe2d502b1f7b62188179ee86b9936020ba8c1816d76c838d35
+sha256.VuraSelector.jar=de0fba573bfe3b0408f30553519c8c9a94b9f562e720fbe13b8ea97f85c37a8c
+sha256.lame.jar=591d346baab6ad6ba3ba9e2f56f9262c18ef0eea18d85188cc344fdf447919ee
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-- Dubluri: ghid scurt la prima deschidere, pe ecranul de început și pe lista de piese (îl redeschizi din meniu › Ghid de început)
-- Dubluri: „Nu păstra niciuna” (sau tasta 0) scoate toate versiunile unei piese; propunerile rămân ca înainte
+- La pornire alegi ce faci: selecție muzicală sau căutare de dubluri; fiecare își arată doar ecranul ei
+- Cu „Înapoi” sau din meniu › Ecranul de început revii oricând la alegere
+- Reparat: textul care ieșea din chenarul „Trage aici folderul cu pachetul”
+- Reparat: pe ferestre mici, ecranul de selecție se derulează în loc să se strângă, iar textele nu se mai taie
