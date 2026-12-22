@@ -1,7 +1,14 @@
-versiune=2.1.9
+versiune=2.2.0
 java=17
-sha256.VuraSelector.jar=7f71830d43c72940b53144c48b49c5def499a6ec611717bd8e12505f94beb283
-sha256.lame.jar=9cf442c66716958fc5388fccee544bc3c2eac24cda2a0bfbde9d37614fb1f03b
+sha256.VuraSelector.jar=5800def0dee01e112e54cf6bbc0f90655debb3a67e06b72891c9e81c3691f5d4
+sha256.lame.jar=d39db89d6d33df582b60e3ccb2d196ad45c512349bb59646b2e9d3791bbfeb16
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-- Dubluri în bibliotecă › Copii: fiecare copie de siguranță a bazei de date Rekordbox e verificată și apare ca „întreagă ✓” sau „deteriorată, n-o folosi”, ca să pui înapoi una sigură.
+Înlocuirea directă în Rekordbox e activă din nou, rescrisă pentru siguranță.
+
+• Programul nu mai scrie în baza ta de date. Lucrează pe o copie, o verifică și abia apoi o pune în loc.
+• Dacă Rekordbox e deschis, așteaptă să îl închizi și continuă singur.
+• La final spui „Totul merge” sau „Am probleme”. „Am probleme” pune înapoi baza de date de dinainte, fișierele audio și waveform-urile mutate de Rekordbox.
+• Fișierele scoase ajung la Coș doar după ce apeși „Totul merge”.
+• Copiile de siguranță se numesc acum master_backup_22dec.db. Le vezi, le pui înapoi sau le ștergi din „Copii”.
+• O bază de date deteriorată e recunoscută de la început și nu e modificată.
