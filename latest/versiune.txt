@@ -1,12 +1,10 @@
-versiune=3.0.1
+versiune=3.1.0
 java=17
-sha256.VuraSelector.jar=ff9f46833c5757ff1fa4cc70cb0b2f8a9e82538291a9ea408b5b209c8cdc5224
-sha256.lame.jar=fc8901ee6c5d21b618a82a89bf4f44ee8287a14a4f794cc390e35a6b93ea0448
+sha256.VuraSelector.jar=9699cbf9ba36babd67313dccddb7561c0fac70b084132ed3d7a6f67a26710bf9
+sha256.lame.jar=0a5839f0fa52784c65ae00c9a9fdb20b778d89e2f13688163111b023da030c07
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
-en=- Change the language right from the menu (Română / English), now with flags
-en=- Duplicates: to keep no version of a track, just untick them all; the “Keep none” button is gone
-en=- The menu is more compact and fits in small windows too
+en=- Beta testing program: chosen beta testers get new versions before everyone else
+en=- New versions are tested before they reach everyone
 ---
-- Limba se schimbă direct din meniu (Română / English), cu steaguri
-- Dubluri: ca să nu păstrezi nicio versiune a unei piese, le debifezi pe toate; butonul „Nu păstra niciuna” a dispărut
-- Meniul e mai compact și încape întreg și pe ferestre mici
+- Program de beta testare: cine e ales beta tester primește versiunile noi înaintea celorlalți
+- Versiunile noi sunt testate înainte să ajungă la toată lumea
