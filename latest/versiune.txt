@@ -1,9 +1,7 @@
-versiune=2.4.4
+versiune=2.4.5
 java=17
-sha256.VuraSelector.jar=90b54e53414bd971976ca855f69958fed948bbcb4b47b7fff7551744ddaa8a83
-sha256.lame.jar=33fd4608ed1bd35537cb5328118524a6c6166a815c884c3102da3dd1a798e341
+sha256.VuraSelector.jar=045d12ce058d1cae0bebe49aa9f73203110e57448c20d21fe59174c50d5df494
+sha256.lame.jar=79336152aaab668f00c1057406bb2870571ecc4c2a1f7dc596a9398a8b079337
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-- Serato: piesele din iTunes / Apple Music nu mai apar ca „nescrise pe disc”
-- Dacă ai ales „Continuă oricum”, nu te mai întreb din nou pentru aceleași piese
-- Titlurile în coreeană, japoneză și alte alfabete se văd corect
+- Dubluri: „Piesă (Artist invitat)” e recunoscută ca aceeași piesă cu „Artist cu Artist invitat - Piesă”, și în edituri
