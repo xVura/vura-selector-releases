@@ -1,12 +1,11 @@
-versiune=2.2.1
+versiune=2.2.2
 java=17
-sha256.VuraSelector.jar=b32970d3f9e6b82b99881a7fd36f1c68ac7b82ec71615185d55dbccb06a58025
-sha256.lame.jar=d8c5acb4916f7f0ebb7940df716c190608f24d056dde9613e08eba11bd9cbc4d
+sha256.VuraSelector.jar=0c36053ff2991fc26556b7058e2e113e494dc482b94eefdfffacf4df84ceb781
+sha256.lame.jar=47dfa6ef800b04a5e686b3f256e66c86ee5f3a32824496b636b049e648ad7f01
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-Înlocuirea se face direct în biblioteca Rekordbox, la locul ei.
+La „Dubluri în bibliotecă” vezi acum avantajele și dezavantajele fiecărei opțiuni.
 
-• Programul găsește singur biblioteca, și pe SSD: PIONEER › Master › master.db. Nu mai muți tu niciun fișier.
-• Dacă ai lucrat înainte pe o copie, trece singur pe biblioteca adevărată, cu alegerile păstrate.
-• Dacă ai o bibliotecă pe calculator și una pe SSD, o ia pe cea folosită ultima dată. O schimbi din „Alta”.
-• „Am probleme” pune înapoi copia de siguranță, tot direct în Master.
+• Baza de date Rekordbox, exportul XML și folderul: ce face fiecare singură și ce rămâne de făcut de tine.
+• „Fiecare versiune” sau „O singură versiune”: ce câștigi și ce pierzi.
+• „Scoate și fișierele de pe disc”: ce se întâmplă pornit și oprit.
