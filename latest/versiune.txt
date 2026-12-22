@@ -1,10 +1,7 @@
-versiune=2.1.0
+versiune=2.1.1
 java=17
-sha256.VuraSelector.jar=a3c5c89eb8e8fbee95f0f61d8151bb5b7ea267c7d5112620d08aacb62163bb06
-sha256.lame.jar=c58f231660c444adf8b2ccc208ebcf174b4e69f6aa41e791e0efb4ff54f8f29b
+sha256.VuraSelector.jar=f7abb09a02b83cac0061cbf045fb854203277fb71f691bf3b41324bc99bafb62
+sha256.lame.jar=ac23cf4d3926478e5e95c8daca1543f188b84934f53491aa10e07d51a2fd0fd1
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-- Dubluri în bibliotecă (Beta): nouă sursă, „Baza de date Rekordbox · direct”. Versiunea păstrată ia locul celei scoase peste tot în Rekordbox: în playlisturi, în istoric și în My Tag, iar intrarea scoasă dispare din colecție.
-- Redările se adună pe versiunea păstrată, ratingul rămâne cel mai mare, iar la copiile identice cue-urile trec pe versiunea păstrată dacă ea n-are.
-- Rekordbox trebuie să fie închis. Înainte de orice schimbare fac o copie de siguranță a bazei de date, pe care o pui înapoi cu butonul „Copii”.
-- Poți lucra și pe o copie a bazei de date, de exemplu adusă de pe alt calculator: atunci se schimbă doar copia, iar Rekordbox de pe calculatorul tău rămâne neatins.
+- Dubluri în bibliotecă: Aplică lucrează doar pe piesele verificate de tine (bifate sau trecute cu „Bun, următoarea”). La celelalte, propunerea mea doar se vede și nu se aplică.
