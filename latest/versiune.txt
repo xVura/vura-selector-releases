@@ -1,7 +1,7 @@
-versiune=2.2.3
+versiune=2.2.4
 java=17
-sha256.VuraSelector.jar=9f464f04b1929797fc94ca42deb534b519fbb284bb5d66493f472426ff9e8d72
-sha256.lame.jar=2855e54cd2a2d935cb34b230fd552fd78a7fe6886be350e5b1e8b247e3e6d916
+sha256.VuraSelector.jar=7867db35ad15b96ca70943fe86c47be5c10f200fee82de426c27c45054b5f092
+sha256.lame.jar=a6bc9d29c370c6b7e1f39f67abafe493cad2b3ff65c7af6a4baabb1f893acbda
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-Textele despre copiile de siguranță sunt mai clare: cât loc ocupă și de unde le ștergi.
+Ecranul de căutare a dublurilor: totul e centrat, iar butonul „Oprește” e mai mare.
