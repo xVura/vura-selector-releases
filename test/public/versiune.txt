@@ -1,10 +1,20 @@
 versiune=3.2.0
 java=17
-sha256.VuraSelector.jar=3991df085f67f3990072c1126d819073acdd11dfc6c0d3d302c442358f152d3d
-sha256.lame.jar=71156809f347e510b8739ba08d376108ea4b7b69a83319d52871597db6fd3831
+sha256.VuraSelector.jar=18ad1188f76de1a2755eef533883f5bb494f6a5feaac38cd26a27420db9405c2
+sha256.lame.jar=5e5dad6fa602733dbd1276adc1dbb2a1936bdea0f46a9a5998c308d2c3198aed
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
+en=- Guided first run: on first opening, the app gives you a small practice pack and you do the selecting, step by step
+en=- The same for duplicates: three practice tracks, you listen and choose which version stays
+en=- Run them again anytime from the menu. Your music and settings aren't touched
+en=- Volume in the menu: a slider in steps of 1, up to 100%; click the speaker to mute
+en=- An empty folder no longer stays at "Loading…"
 en=- Account also shows the app version
 en=- Beta testers see a "Beta tester" badge at the top, next to the name
 ---
+- Prima rundă ghidată: la prima deschidere, programul îți dă un pachet mic de probă și îl selectezi tu, pas cu pas
+- La fel la dubluri: trei piese de probă, tu asculți și tu alegi ce versiune rămâne
+- Rundele se reiau oricând din meniu. Muzica și setările tale nu se ating
+- Volum în meniu: glisor din 1 în 1, până la 100%; clic pe difuzor oprește sunetul
+- Un folder gol nu mai rămâne la „Se încarcă…”
 - În Cont apare și versiunea programului
 - Beta testerii văd semnul „Beta tester” sus, lângă nume
