@@ -1,11 +1,10 @@
-versiune=2.4.1
+versiune=2.4.2
 java=17
-sha256.VuraSelector.jar=2d3f41cbb413f3257152e37a85b49a58393ce4d335379d9f90f71e111570225c
-sha256.lame.jar=843a75d2c70acf21e34e17a0d9e2b935ecea8117b33c0f4532d491762b606402
+sha256.VuraSelector.jar=c42bc54940f63e14e1d837739b97c9734e1bb264a881e377e0f3f2ee89a2e746
+sha256.lame.jar=368370c77f10064183e8453ab0c20996eca1ef9834b7ff1cbb186db8f571e9f1
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-Pentru cine folosește Rekordbox și pe Mac, și pe Windows: „Copie pentru Windows” (pe Windows: „Copie pentru Mac”), în pagina Rekordbox.
+„Dubluri în bibliotecă” vine cu abonamentul.
 
-• Scrii ce literă are discul pe celălalt calculator, iar eu fac o copie a bazei de date cu toate căile schimbate.
-• Copia ajunge într-un folder pe Desktop, cu pașii scriși. O muți tu dincolo.
-• master.db de pe calculatorul acesta rămâne neatins.
+• În perioada de probă vezi în program cum arată și ce face.
+• După ce treci pe abonament, se deblochează singură, pe același email și aceeași cheie.
