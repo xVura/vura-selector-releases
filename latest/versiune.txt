@@ -1,8 +1,8 @@
-versiune=2.1.6
+versiune=2.1.7
 java=17
-sha256.VuraSelector.jar=e74a9934c569708788931caba2eb065640eb39d3111446cce7449b58c66a5fcb
-sha256.lame.jar=a289a243f95894e4a8925763fa333df72f8b1c40b6faf79c505ea7c37acc48b8
+sha256.VuraSelector.jar=50411ca5fe79d35ccee58a76ecda87d918b2e2e39101ecb4d0c21f7c3888665a
+sha256.lame.jar=2d7f35942a9279f9b2886cee259110919523b767952716066cf423bd9413948c
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-- Dubluri în bibliotecă: buton „Pauză”. Alegerile se salvează singure la fiecare piesă, iar când revii (chiar după ce închizi programul) apeși „Continuă verificarea”. Reiau aceeași bibliotecă și sar la prima piesă neverificată.
-- Piesele verificate rămân la „Verificate” și la scanările următoare, deci nu mai treci încă o dată prin ele. O piesă redevine „de verificat” doar dacă îi apare o versiune nouă.
+- Dubluri în bibliotecă: tab nou „Lipsă”, cu piesele care au o versiune Missing File în Rekordbox și alta pe disc. Rekordbox nu le poate face Relocate („există deja în colecție”). Aici păstrezi versiunea de pe disc, iar ea îi ia locul celei lipsă peste tot: playlisturi, istoric, My Tag.
+- Versiunile lipsă sunt marcate „lipsă (Missing File)” când lucrezi pe baza de date folosită de Rekordbox.
