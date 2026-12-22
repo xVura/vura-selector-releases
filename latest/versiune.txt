@@ -1,8 +1,8 @@
-versiune=2.1.2
+versiune=2.1.3
 java=17
-sha256.VuraSelector.jar=cf39d31f44f0e75998971ad0833a152ca3280da609356a501880a5d11d8cc924
-sha256.lame.jar=a70d65f0b6a851d677b15aae823fcba15b608077ce866ac55c2dbb733301ccf6
+sha256.VuraSelector.jar=b565abf05b67152c5557138a23361a7c2217f945735cd22287d6ceaa469bae4a
+sha256.lame.jar=23f585af6274f616f030c9bf626a980c3a47114ae085fb3855b8992fd65baeeb
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-- Dubluri în bibliotecă: recunosc mult mai bine aceeași piesă scrisă diferit prin pack-uri. Exemple: „B.U.G. Mafia” = „BUG MAFIA” = „B.U.G Mafia cu Mario”. Ignor prefixele și numerele „92.1 - …”, „(HIP HOP) 092 - …”, „… 92”, „… 2008”, „… (85)”, site-urile „[www…]” și artistul repetat în titlu.
-- Editurile DJ cu nume („Andrew S Intro”, „Acoustic Intro FL4V”) apar acum ca versiuni ale aceleiași piese. Remixurile altor artiști rămân separate.
+- Dubluri în bibliotecă: la fiecare versiune care iese scrie acum ce versiune păstrată îi ia locul în Rekordbox („în locul ei rămâne: …”). Un clic pe rândul acela o schimbă cu următoarea versiune păstrată.
+- Dacă nu alegi tu, îi ia locul aceeași versiune (Extended în locul Extended, Radio Edit în locul Radio Edit). Dacă n-ai păstrat-o, îi ia locul cea mai bună versiune păstrată: cea din cele mai multe playlisturi, cu cue-uri, apoi cea cu calitatea cea mai bună. Alegerea se ține minte.
