@@ -31,7 +31,7 @@ WORK=$(mktemp -d)
 # ── Windows ──
 W="$WORK/Vura Selector Windows"
 mkdir -p "$W/app" "$W/LAME"
-cp "$P/win/Vura Selector.exe" "$P/win/CITESTE.txt" "$W/"
+cp "$P/win/Vura Selector.exe" "$P/win/CITESTE.txt" "$P/win/README.txt" "$W/"
 cp "$JARS/VuraSelector.jar" "$JARS/lame.jar" "$JARS/sqlite.jar" "$W/app/"
 cp "$P"/LAME/* "$W/LAME/"
 cp -r "$RT_WIN" "$W/runtime"
@@ -49,8 +49,8 @@ cp "$JARS/VuraSelector.jar" "$JARS/lame.jar" "$JARS/sqlite.jar" "$A/app/"
 cp -a "$RT_ARM" "$A/runtime/arm64"; cp -a "$RT_X64" "$A/runtime/x64"
 chmod +x "$A"/runtime/*/bin/* 2>/dev/null || true
 chmod +x "$A"/runtime/*/lib/jspawnhelper 2>/dev/null || true
-cp "$P/mac/CITESTE.txt" "$M/"
-(cd "$M" && rm -f "$OUT/Vura-Selector-macOS.zip" && zip -qry "$OUT/Vura-Selector-macOS.zip" "Vura Selector.app" CITESTE.txt)
+cp "$P/mac/CITESTE.txt" "$P/mac/README.txt" "$M/"
+(cd "$M" && rm -f "$OUT/Vura-Selector-macOS.zip" && zip -qry "$OUT/Vura-Selector-macOS.zip" "Vura Selector.app" CITESTE.txt README.txt)
 
 # pentru verificare locală: folderele dezarhivate rămân în $OUT/pachete
 rm -rf "$OUT/pachete" && mv "$WORK" "$OUT/pachete"
