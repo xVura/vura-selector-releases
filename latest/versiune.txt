@@ -1,7 +1,14 @@
-versiune=2.2.4
+versiune=2.3.0
 java=17
-sha256.VuraSelector.jar=7867db35ad15b96ca70943fe86c47be5c10f200fee82de426c27c45054b5f092
-sha256.lame.jar=a6bc9d29c370c6b7e1f39f67abafe493cad2b3ff65c7af6a4baabb1f893acbda
+sha256.VuraSelector.jar=94659cfe106322e3086a3fad30bf7c911f6a4e75ef1b9fcf3ead1dc8d3a570c2
+sha256.lame.jar=c47f854f3f27468407a7743eab6552ff0c69c36053a9c7c197d9ee8038a9c90c
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-Ecranul de căutare a dublurilor: totul e centrat, iar butonul „Oprește” e mai mare.
+„Dubluri în bibliotecă” e mult mai simplu: patru pași, un singur buton de început.
+
+• Îmi arăți unde e master.db (de obicei îl găsesc singur).
+• Pun două fișiere pe Desktop: copia în care lucrez și un backup. master.db rămâne neatins.
+• La final alegi tu: „Înlocuiește master.db” sau „Nu acum”.
+• „Am probleme”: pun backupul la loc și îți pregătesc un mail către noi.
+• Nou, pentru cine mută biblioteca între un Mac și un laptop cu Windows: „Mac ↔ Windows” potrivește căile pieselor cu calculatorul pe care ești.
+• Exportul XML și folderul simplu sunt acum la „Fără master.db”.
