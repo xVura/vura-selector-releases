@@ -1,0 +1,13 @@
+versiune=3.1.1
+publica=3.2.0
+java=17
+sha256.VuraSelector.jar=200f29156574afe26ace8d285bbdc41c86cc0c6078500de2cadd3d40db8da0ae
+sha256.lame.jar=d6e6c59f30b7f1cd4537515e72d239feb9b0e1ea2a971dcfc0a52b0b764ea3d7
+sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
+en=- Beta testers see a "Beta tester" badge at the top, next to the name, and in Account
+en=- Account also shows the app version
+en=- Test versions are numbered like 3.1.1; customers get them as 3.2.0
+---
+- Beta testerii văd semnul „Beta tester” sus, lângă nume, și în Cont
+- În Cont apare și versiunea programului
+- Versiunile de test au numere de forma 3.1.1; la clienți ajung ca 3.2.0

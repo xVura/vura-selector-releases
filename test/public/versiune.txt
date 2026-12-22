@@ -1,0 +1,10 @@
+versiune=3.2.0
+java=17
+sha256.VuraSelector.jar=3991df085f67f3990072c1126d819073acdd11dfc6c0d3d302c442358f152d3d
+sha256.lame.jar=71156809f347e510b8739ba08d376108ea4b7b69a83319d52871597db6fd3831
+sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
+en=- Account also shows the app version
+en=- Beta testers see a "Beta tester" badge at the top, next to the name
+---
+- În Cont apare și versiunea programului
+- Beta testerii văd semnul „Beta tester” sus, lângă nume
