@@ -1,7 +1,8 @@
-versiune=2.1.1
+versiune=2.1.2
 java=17
-sha256.VuraSelector.jar=f7abb09a02b83cac0061cbf045fb854203277fb71f691bf3b41324bc99bafb62
-sha256.lame.jar=ac23cf4d3926478e5e95c8daca1543f188b84934f53491aa10e07d51a2fd0fd1
+sha256.VuraSelector.jar=cf39d31f44f0e75998971ad0833a152ca3280da609356a501880a5d11d8cc924
+sha256.lame.jar=a70d65f0b6a851d677b15aae823fcba15b608077ce866ac55c2dbb733301ccf6
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-- Dubluri în bibliotecă: Aplică lucrează doar pe piesele verificate de tine (bifate sau trecute cu „Bun, următoarea”). La celelalte, propunerea mea doar se vede și nu se aplică.
+- Dubluri în bibliotecă: recunosc mult mai bine aceeași piesă scrisă diferit prin pack-uri. Exemple: „B.U.G. Mafia” = „BUG MAFIA” = „B.U.G Mafia cu Mario”. Ignor prefixele și numerele „92.1 - …”, „(HIP HOP) 092 - …”, „… 92”, „… 2008”, „… (85)”, site-urile „[www…]” și artistul repetat în titlu.
+- Editurile DJ cu nume („Andrew S Intro”, „Acoustic Intro FL4V”) apar acum ca versiuni ale aceleiași piese. Remixurile altor artiști rămân separate.
