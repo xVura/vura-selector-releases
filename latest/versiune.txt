@@ -1,8 +1,7 @@
-versiune=2.1.7
+versiune=2.1.8
 java=17
-sha256.VuraSelector.jar=50411ca5fe79d35ccee58a76ecda87d918b2e2e39101ecb4d0c21f7c3888665a
-sha256.lame.jar=2d7f35942a9279f9b2886cee259110919523b767952716066cf423bd9413948c
+sha256.VuraSelector.jar=882e2d44089fa3e9cd76fc6b96cd7e68ca418c2bfe10f66a40908c906b618987
+sha256.lame.jar=e9655e618d30fab30d9efcf04be694fd1d051f817e65e72205cd8f14ff3417dd
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-- Dubluri în bibliotecă: tab nou „Lipsă”, cu piesele care au o versiune Missing File în Rekordbox și alta pe disc. Rekordbox nu le poate face Relocate („există deja în colecție”). Aici păstrezi versiunea de pe disc, iar ea îi ia locul celei lipsă peste tot: playlisturi, istoric, My Tag.
-- Versiunile lipsă sunt marcate „lipsă (Missing File)” când lucrezi pe baza de date folosită de Rekordbox.
+- Siguranță: înlocuirea directă în baza de date folosită de Rekordbox e oprită temporar, până lămuresc o problemă raportată (după înlocuire nu se mai puteau adăuga piese în playlisturi). Restaurarea copiilor de siguranță (Copii › Pune înapoi) merge în continuare. Până atunci folosește exportul XML.
