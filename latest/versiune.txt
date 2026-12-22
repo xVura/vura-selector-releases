@@ -1,10 +1,10 @@
-versiune=2.4.2
+versiune=2.4.3
 java=17
-sha256.VuraSelector.jar=c42bc54940f63e14e1d837739b97c9734e1bb264a881e377e0f3f2ee89a2e746
-sha256.lame.jar=368370c77f10064183e8453ab0c20996eca1ef9834b7ff1cbb186db8f571e9f1
+sha256.VuraSelector.jar=ade950fa28cd9977fcb78a63719e4329c2745b84ac317b6ffcade2960f96af57
+sha256.lame.jar=02e059ee20fa8160998abde61ac705b3b89cf46bf76a113a2c4cbeaece67f147
 sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
 ---
-„Dubluri în bibliotecă” vine cu abonamentul.
-
-• În perioada de probă vezi în program cum arată și ce face.
-• După ce treci pe abonament, se deblochează singură, pe același email și aceeași cheie.
+- Serato: nu mai apare „modificări nesalvate” când nu e cazul, nici după ce pui backupul la loc
+- Serato: dacă o piesă sau un crate nu e încă scris pe disc, îți spun care
+- Alegerile făcute în Traktor nu mai apar ca verificate în Serato, și invers
+- Dacă programul de DJ e deschis, îți cer să-l închizi, ca să caut în biblioteca la zi
