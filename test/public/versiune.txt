@@ -1,8 +1,0 @@
-versiune=3.3.0
-java=17
-sha256.VuraSelector.jar=e35764b11667631056c2c38401e67c2e133fdc8bc0b01512cb4d3071b0f001a4
-sha256.lame.jar=746c82e0f13e97f9b30a3b593a28a8ad30f2032a3e0b1e3d98489a1a3834ae50
-sha256.sqlite.jar=d6173a70484ccf6e282910a1db39f97784817c6a13a2434859554a794108ce09
-en=- "Refer a friend" (the referral code) is gone from Account
----
-- Din Cont a dispărut „Adu un prieten” (codul de recomandare)
